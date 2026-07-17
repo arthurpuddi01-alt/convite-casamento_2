@@ -1,0 +1,620 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    font-family:'Cormorant Garamond',serif;
+
+    background:#0c1f45;
+
+    overflow:hidden;
+
+}
+
+
+/* ================= TELAS ================= */
+
+
+.tela{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:scale(.96);
+
+    transition:.7s ease;
+
+}
+
+
+.tela.ativa{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:scale(1);
+
+}
+
+
+
+
+
+/* ================= CORTINA ================= */
+
+
+.cortina{
+
+    width:100%;
+
+    height:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+
+    background:
+    linear-gradient(to right,
+    #fff,
+    #eeeeee,
+    #fff,
+    #e8e8e8,
+    #fff);
+
+}
+
+
+
+.cortina::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+
+    background:repeating-linear-gradient(
+    90deg,
+    rgba(255,255,255,.8) 0px,
+    rgba(255,255,255,.8) 35px,
+    rgba(220,220,220,.9) 50px,
+    rgba(255,255,255,.8) 70px
+    );
+
+
+    opacity:.55;
+
+    mix-blend-mode:multiply;
+
+
+    pointer-events:none;
+
+}
+
+
+
+
+
+/* ================= LAÇO ================= */
+
+
+.laco{
+
+    width:170px;
+
+    height:170px;
+
+    border-radius:50%;
+
+    background:#102c63;
+
+    position:absolute;
+
+    top:60px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.25);
+
+}
+
+
+
+.laco::before,
+.laco::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:120px;
+
+    height:65px;
+
+    background:#102c63;
+
+    top:55px;
+
+}
+
+
+
+.laco::before{
+
+    left:-70px;
+
+    border-radius:100px 0 100px 0;
+
+    transform:rotate(-15deg);
+
+}
+
+
+
+.laco::after{
+
+    right:-70px;
+
+    border-radius:0 100px 0 100px;
+
+    transform:rotate(15deg);
+
+}
+
+
+
+
+
+/* ================= TAG ================= */
+
+
+.tag{
+
+    margin-top:120px;
+
+    width:430px;
+
+    padding:45px;
+
+    background:white;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    position:relative;
+
+    z-index:2;
+
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.18);
+
+
+    animation:entrada .8s;
+
+}
+
+
+
+.tag::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:4px;
+
+    height:30px;
+
+    background:#777;
+
+    top:-30px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+}
+
+
+
+
+
+.tag h2{
+
+    font-size:18px;
+
+    letter-spacing:4px;
+
+    color:#666;
+
+}
+
+
+
+.titulo-convite{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:60px;
+
+    font-weight:700;
+
+    color:#0d2b66;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+}
+
+
+
+
+.iniciais{
+
+    margin-top:20px;
+
+    font-size:25px;
+
+    font-weight:bold;
+
+    letter-spacing:8px;
+
+    color:#0d2b66;
+
+}
+
+
+
+
+
+/* ================= BOTÕES ================= */
+
+
+button{
+
+    margin-top:35px;
+
+    padding:16px 45px;
+
+    border:none;
+
+    border-radius:40px;
+
+
+    background:#0d2b66;
+
+    color:white;
+
+
+    font-size:17px;
+
+    cursor:pointer;
+
+
+    font-family:'Cormorant Garamond',serif;
+
+
+    transition:.35s;
+
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.25);
+
+
+    position:relative;
+
+    z-index:20;
+
+}
+
+
+
+button:hover{
+
+    background:#163d87;
+
+    transform:translateY(-3px) scale(1.03);
+
+}
+
+
+
+button:active{
+
+    transform:scale(.92);
+
+}
+
+
+
+
+
+/* ================= CARD ================= */
+
+
+.card{
+
+    width:90%;
+
+    max-width:650px;
+
+
+    background:white;
+
+
+    padding:60px;
+
+
+    border-radius:18px;
+
+
+    text-align:center;
+
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.28);
+
+
+    animation:entrada .8s;
+
+}
+
+
+
+.card h1{
+
+    font-family:'Pinyon Script',cursive;
+
+    font-size:55px;
+
+    color:#0d2b66;
+
+}
+
+
+
+.card h2{
+
+    font-size:34px;
+
+    color:#0d2b66;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.card p{
+
+    font-size:23px;
+
+    color:#555;
+
+    line-height:1.7;
+
+}
+
+
+
+
+
+/* ================= BOTOES ================= */
+
+
+.botoes{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.botoes button{
+
+    width:180px;
+
+}
+
+
+
+
+
+/* ================= CORAÇÃO ================= */
+
+
+.coracao{
+
+    font-size:75px;
+
+    margin-top:40px;
+
+    cursor:pointer;
+
+    user-select:none;
+
+
+    animation:pulsar 1.8s infinite;
+
+
+    transition:.3s;
+
+}
+
+
+
+.coracao:hover{
+
+    transform:scale(1.2);
+
+}
+
+
+
+.clique{
+
+    font-size:18px !important;
+
+    margin-top:15px;
+
+}
+
+
+
+
+
+/* ================= ANIMAÇÕES ================= */
+
+
+@keyframes entrada{
+
+
+from{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+}
+
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+}
+
+
+
+@keyframes pulsar{
+
+
+50%{
+
+    transform:scale(1.18);
+
+}
+
+
+}
+
+
+
+
+
+
+/* ================= CELULAR ================= */
+
+
+@media(max-width:768px){
+
+
+.tag{
+
+    width:92%;
+
+    padding:35px;
+
+}
+
+
+
+.titulo-convite{
+
+    font-size:45px;
+
+}
+
+
+
+.card{
+
+    padding:35px;
+
+}
+
+
+
+.card h1{
+
+    font-size:42px;
+
+}
+
+
+
+.card h2{
+
+    font-size:27px;
+
+}
+
+
+
+.card p{
+
+    font-size:20px;
+
+}
+
+
+
+.botoes{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+
+button{
+
+    width:100%;
+
+}
+
+
+}
